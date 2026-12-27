@@ -8,9 +8,32 @@ CS student at Colorado School of Mines pursuing a combined BS/MS with a data sci
 - **Raven Biosystems:** Raspberry Pi imaging and computer vision tools.
 
 ## Tech
-- **Languages:** C/C++, Python, TypeScript, Java, SQL, R
-- **Infrastructure:** Linux, Docker, GitHub Actions, Terraform, Git
-- **Data & Applications:** InfluxDB, Grafana, Databricks, Protobuf, React
+
+### Languages
+
+![C](https://img.shields.io/badge/C-394AAB?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-306998?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B04421?style=flat&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+
+### Infrastructure
+
+![Linux](https://img.shields.io/badge/Linux-30363D?style=flat&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-086AAE?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-285AAF?style=flat&logo=githubactions&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-6543A9?style=flat&logo=terraform&logoColor=white)
+![Git](https://img.shields.io/badge/Git-B83925?style=flat&logo=git&logoColor=white)
+
+### Data & Applications
+
+![InfluxDB](https://img.shields.io/badge/InfluxDB-5846A6?style=flat&logo=influxdb&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-A84908?style=flat&logo=grafana&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-BD3627?style=flat&logo=databricks&logoColor=white)
+![Protobuf](https://img.shields.io/badge/Protobuf-475569?style=flat)
+![React](https://img.shields.io/badge/React-176782?style=flat&logo=react&logoColor=white)
 
 ## Current Focus
 - Platform engineering and developer productivity
