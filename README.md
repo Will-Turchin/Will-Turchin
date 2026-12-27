@@ -2,6 +2,8 @@
 
 CS student at Colorado School of Mines pursuing a combined BS/MS with a data science focus. Interested in platform engineering, backend systems, and turning hardware data into useful insights.
 
+[Visit my website](https://willturchin.com)
+
 ## Tech
 
 ### Languages
@@ -37,12 +39,3 @@ CS student at Colorado School of Mines pursuing a combined BS/MS with a data sci
 ![Protobuf](https://img.shields.io/badge/Protobuf-475569?style=flat)
 ![Teensy](https://img.shields.io/badge/Teensy-315E78?style=flat)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-982744?style=flat&logo=raspberrypi&logoColor=white)
-
-## Current Focus
-- Platform engineering and developer productivity
-- Vehicle telemetry and data pipelines
-- Algorithms and systems programming
-
-## Projects
-- [Portfolio](https://willturchin.com) Website Portfolio
-- [ThePipeline](https://github.com/Mines-Formula/ThePipeline) Processing recorded vehicle telemetry for analysis.
