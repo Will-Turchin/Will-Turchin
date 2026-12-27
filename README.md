@@ -2,11 +2,6 @@
 
 CS student at Colorado School of Mines pursuing a combined BS/MS with a data science focus. Interested in platform engineering, backend systems, and turning hardware data into useful insights.
 
-## Experience
-- **Ibotta:** Developer tooling, dependency automation, CI/CD, and Databricks serverless migration.
-- **Mines Formula SAE:** Leading telemetry and data visualization work, from CAN bus data collection to processing pipelines and dashboards.
-- **Raven Biosystems:** Raspberry Pi imaging and computer vision tools.
-
 ## Tech
 
 ### Languages
